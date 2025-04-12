@@ -67,7 +67,25 @@ email_spam/
 
 ### Training the Model
 ```bash
-python train_model.py
+# Using the main entry point
+python main.py --mode train
+
+# Or using the helper script
+./scripts/train.sh
+```
+
+### Evaluating the Model
+```bash
+# Using the main entry point
+python main.py --mode eval
+
+# Or using the helper script
+./scripts/eval.sh
+```
+
+### Running Inference
+```bash
+python main.py --mode infer --text "Your message here"
 ```
 
 ### Running the Web Application
@@ -91,7 +109,7 @@ Place your dataset at `./data/spam.csv` or modify the path in `train_model.py`.
 
 ### Training Command
 ```bash
-python train_model.py
+python main.py --mode train
 ```
 
 The training script:
@@ -100,6 +118,17 @@ The training script:
 3. Extracts text features using CountVectorizer
 4. Trains a Multinomial Naive Bayes classifier
 5. Evaluates performance and saves the model
+
+### Evaluation Command
+```bash
+python main.py --mode eval
+```
+
+The evaluation script:
+1. Loads the trained model and vectorizer
+2. Prepares test data using the same preprocessing
+3. Computes accuracy and classification metrics
+4. Displays detailed performance report
 
 ### Evaluation Metrics
 The model provides:
