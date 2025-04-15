@@ -193,3 +193,5 @@ This model is designed for educational and research purposes in spam detection. 
 - [ ] **Multi-language Support**: Extend to support multiple languages
 - [ ] **Performance Monitoring**: Add model drift detection and monitoring
 - [ ] **Documentation**: Expand API documentation and usage examples
+## Overview
+- Added basic project overview section.

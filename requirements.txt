@@ -4,3 +4,4 @@ numpy==1.19.5
 streamlit==1.1.0
 joblib==1.1.0
 scipy==1.5.4
+pyyaml
