@@ -195,3 +195,6 @@ This model is designed for educational and research purposes in spam detection. 
 - [ ] **Documentation**: Expand API documentation and usage examples
 ## Overview
 - Added basic project overview section.
+## Features
+- Detects spam emails using machine learning.
+- Lightweight and fast.
