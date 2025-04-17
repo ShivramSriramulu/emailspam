@@ -198,3 +198,7 @@ This model is designed for educational and research purposes in spam detection. 
 ## Features
 - Detects spam emails using machine learning.
 - Lightweight and fast.
+## Quickstart
+```bash
+python main.py --input sample_email.txt
+```
